@@ -1,0 +1,11 @@
+<h2>GitHub Repo Explainer Agent (AWS)</h2>
+
+<form method="post">
+    <input type="text" name="repo_url" placeholder="Enter GitHub Repo URL" size="50">
+    <button type="submit">Explain Repo</button>
+</form>
+
+{% if result %}
+<h3>Explanation</h3>
+<pre>{{ result }}</pre>
+{% endif %}
